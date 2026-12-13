@@ -19,8 +19,8 @@
   },
   "homepage": "https://github.com/pandasuite/webpage-markers-js#readme",
   "devDependencies": {
-    "release-it": "^13.6.2",
-    "webpack": "^4.43.0",
+    "release-it": "^21.2.0",
+    "webpack": "^5.113.0",
     "webpack-cli": "^3.3.11"
   },
   "dependencies": {
